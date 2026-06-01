@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Rust
+task2/rust_worker/target/
+
+# Temp / shmem files
+*.shmem
+
+# OS
+.DS_Store
+Thumbs.db
